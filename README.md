@@ -1,4 +1,4 @@
-<a href="https://sahan-portfolio-lake.vercel.app/"><img src="assets/banner-steps.svg" width="100%" alt="From first sketch to launch. Five versions of Sahan climb a staircase: think, design, code, build XR, ship"></a>
+<a href="https://sahan-portfolio-lake.vercel.app/"><img src="assets/banner-process.svg" width="100%" alt="From first sketch to launch. Five versions of Sahan climb a staircase: think, design, code, add AI, ship"></a>
 
 **Sahan Wijesundara**, designer and developer in Kandy, Sri Lanka.
 
@@ -33,7 +33,7 @@ Most of my client work lives in private repos. These are open:
 
 ### Toolkit
 
-<img src="assets/toolkit.svg" width="100%" alt="AI and ML: Claude, YOLO, MediaPipe. Design and frontend: Figma, React, TypeScript, Shopify. Backend and data: Node.js, Express, FastAPI, PostgreSQL, MongoDB, Supabase, Drizzle, Stripe. Cloud and DevOps: Docker, Git, GitHub Actions, Cloudflare, DigitalOcean.">
+<img src="assets/toolkit-panel.svg" width="100%" alt="AI and ML: Claude, YOLO, MediaPipe. Design and frontend: Figma, React, TypeScript, Shopify. Backend and data: Node.js, Express, FastAPI, PostgreSQL, MongoDB, Supabase, Drizzle, Stripe. Cloud and DevOps: Docker, Git, GitHub Actions, Cloudflare, DigitalOcean.">
 
 ### Journey
 
