@@ -1,4 +1,4 @@
-<a href="https://sahan-portfolio-lake.vercel.app/"><img src="assets/banner-team.svg" width="100%" alt="Five versions of Sahan standing on the letters of his name: think, design, code, build XR, ship"></a>
+<a href="https://sahan-portfolio-lake.vercel.app/"><img src="assets/banner-steps.svg" width="100%" alt="From first sketch to launch. Five versions of Sahan climb a staircase: think, design, code, build XR, ship"></a>
 
 **Sahan Wijesundara**, designer and developer in Kandy, Sri Lanka.
 
