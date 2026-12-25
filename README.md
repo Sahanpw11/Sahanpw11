@@ -19,17 +19,9 @@ I design and build websites, apps and AI tools, and I take them from the first s
 
 Also built: [Odd Space](https://sahan-portfolio-lake.vercel.app/work/odd-space), [AI Canvas](https://sahan-portfolio-lake.vercel.app/work/ai-canvas), [Fetchly](https://sahan-portfolio-lake.vercel.app/work/fetchly), [La Lavish](https://sahan-portfolio-lake.vercel.app/work/la-tavish), [ArchHive Co.](https://sahan-portfolio-lake.vercel.app/work/archhive) and [Sandeepana Herath](https://sahan-portfolio-lake.vercel.app/work/sandeepana-herath).
 
-### Code you can read
+### In their words
 
-Most of my client work lives in private repos. These are open:
-
-| Repo | What it is |
-| :-- | :-- |
-| [medimind](https://github.com/Sahanpw11/medimind) | Healthcare platform prototype on MongoDB, Express, FastAPI and a React PWA. Synthetic data only. |
-| [nexus-learning-lms](https://github.com/Sahanpw11/nexus-learning-lms) | Learning platform for tuition classes, with roles for students, teachers and admins. |
-| [3d_scene_editor](https://github.com/Sahanpw11/3d_scene_editor) | Browser 3D editor in React Three Fiber and TypeScript. |
-| [Letter_extraction_from_Rock_inscriptions](https://github.com/Sahanpw11/Letter_extraction_from_Rock_inscriptions) | Pulls individual letters out of photos of rock inscriptions with OpenCV. |
-| [Paddy-field-drone-model](https://github.com/Sahanpw11/Paddy-field-drone-model) | Finds Sri Lankan paddy fields from the air, for drone fertilizing. |
+<a href="https://sahan-portfolio-lake.vercel.app/"><img src="assets/testimonials.svg" width="100%" alt="Nimesh Wickramasinghe, CEO of ODDSPACE: he delivered exactly what we needed, and at times understood our requirements better than we did.; Sandeepana Herath, Senior Graphic Designer, Sprig: He understood the look and feel I wanted for my portfolio and turned it into a modern, polished website; Thumula Niluminda, Creative Designer and Photographer: he consistently delivered high-quality solutions that exceeded our expectations; Tharun Chandran, Full Stack AI/ML Engineer: organized, solution-focused, and always a step ahead."></a>
 
 ### Toolkit
 
